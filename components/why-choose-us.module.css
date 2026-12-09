@@ -1,0 +1,58 @@
+.section { background:#F8F6EF; color:#252D29; }
+.section > header h2 { color:#164D40; }
+.benefits { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin-top:36px; }
+.benefit { display:flex; flex-direction:column; min-width:0; padding:26px; border:1px solid #DCE3D8; border-radius:10px; background:linear-gradient(135deg,#FFFDF7,#EDF1E8); box-shadow:0 5px 9px rgba(22,77,64,.04),0 12px 23px rgba(22,77,64,.06); transition:transform 300ms ease,box-shadow 300ms ease,border-color 300ms ease; }
+.benefitMeta { position:relative; display:flex; align-items:center; justify-content:space-between; color:#164D40; padding-bottom:18px; margin-bottom:18px; }
+.benefitMeta::after { content:""; position:absolute; bottom:0; left:0; width:28px; height:1px; background:#BA9860; }
+.benefitMeta span { color:#BA9860; font-size:11px; font-weight:600; letter-spacing:.15em; }
+.benefit h3 { font-family:var(--font-heading),Georgia,serif; color:#164D40; font-size:27px; line-height:1.15; font-weight:600; margin-bottom:12px; }
+.benefit p { color:#252D29; font-size:14px; line-height:1.8; }
+.transparency { background:#164D40; color:#F8F6EF; padding:clamp(28px,4.5vw,60px); margin-top:52px; border-radius:4px; }
+.introduction { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(0,1fr); align-items:center; gap:32px; }
+.label { display:flex; align-items:center; gap:12px; font-size:10px; font-weight:700; line-height:1.6; letter-spacing:.15em; color:#F8F6EF; margin-bottom:20px; }
+.label span { width:26px; height:1px; flex:none; background:#BA9860; }
+.section .transparency h2 { color:#F8F6EF; font-size:clamp(36px,4.1vw,58px); line-height:1.08; }
+.introCopy { max-width:560px; margin-top:22px; font-size:15px; line-height:1.8; color:#E1EBE4; }
+.illustration { display:block; width:100%; max-width:270px; height:auto; aspect-ratio:260 / 230; justify-self:center; }
+.compensation { display:grid; grid-template-columns:28px minmax(0,1fr); gap:20px; margin-top:32px; padding:27px 0; border-block:1px solid rgb(248 246 239 / 24%); }
+.compensation > svg, .commitment > svg { color:#BA9860; margin-top:4px; }
+.transparency h3 { font-family:var(--font-heading),Georgia,serif; font-weight:500; font-size:27px; line-height:1.2; margin-bottom:10px; color:#F8F6EF; }
+.compensation p, .commitment p { font-size:14px; line-height:1.8; color:#E1EBE4; }
+.compensation p { max-width:900px; }
+.commitments { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 6%; padding:32px 0; }
+.commitment { display:grid; grid-template-columns:22px minmax(0,1fr); align-items:start; gap:15px; }
+.commitment h3 { font-size:25px; }
+.closing { border-top:1px solid rgb(248 246 239 / 24%); padding-top:26px; text-align:center; color:#F8F6EF; font-family:var(--font-heading),Georgia,serif; font-size:clamp(24px,2.4vw,32px); font-style:italic; line-height:1.4; text-wrap:balance; }
+@media (min-width:1001px) {
+  .benefit h3 { min-height:3.45em; }
+}
+@media (max-width:1000px) {
+  .benefits { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .introduction { grid-template-columns:minmax(0,1.8fr) minmax(0,1fr); gap:22px; }
+}
+@media (max-width:700px) {
+  .benefits { grid-template-columns:minmax(0,1fr); gap:24px; margin-top:28px; }
+  .benefit { padding:24px; }
+  .transparency { margin-top:36px; padding:28px 22px; }
+  .introduction { grid-template-columns:minmax(0,1fr); gap:18px; }
+  .illustration { max-width:175px; }
+  .section .transparency h2 { font-size:clamp(34px,8.5vw,48px); }
+  .label { font-size:9px; letter-spacing:.12em; gap:9px; }
+  .label span { width:18px; }
+  .introCopy { margin-top:18px; font-size:14px; }
+  .compensation { margin-top:20px; gap:12px; padding:23px 0; grid-template-columns:24px minmax(0,1fr); }
+  .compensation > svg { width:24px; }
+  .commitments { grid-template-columns:minmax(0,1fr); gap:24px; padding:26px 0; }
+  .commitment { gap:12px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .illustration path { stroke-dasharray:none !important; stroke-dashoffset:0 !important; }
+}
+
+@media (hover:hover) and (pointer:fine) {
+  .benefit:hover { transform:translateY(-4px); border-color:#BA9860; box-shadow:0 8px 14px rgba(22,77,64,.06),0 18px 30px rgba(22,77,64,.09); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .benefit { transition:none; opacity:1 !important; translate:none !important; }
+  .benefit:hover { transform:none; }
+}

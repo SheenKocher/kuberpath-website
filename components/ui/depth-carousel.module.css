@@ -1,0 +1,39 @@
+.carousel {
+  width: 100%;
+  min-width: 0;
+  overflow: clip;
+  perspective: 1400px;
+  user-select: none;
+}
+.carousel:focus-visible, .carousel button:focus-visible {
+  outline: 2px solid #164d40;
+  outline-offset: 4px;
+}
+.stage {
+  position: relative;
+  height: clamp(230px, 33vw, 340px);
+  transform-style: preserve-3d;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.stage:active { cursor: grabbing; }
+.card {
+  position: absolute;
+  top: 50%;
+  left: 44%;
+  overflow: hidden;
+  border-radius: 10px;
+  transform-style: preserve-3d;
+  box-shadow: 0 8px 20px rgb(22 77 64 / 0.12);
+  backface-visibility: hidden;
+}
+.card img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.navigation { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.arrow, .indicator { display: inline-flex; align-items: center; justify-content: center; flex: none; border: 0; cursor: pointer; color: #164d40; background: transparent; }
+.arrow { width: 44px; height: 44px; border-radius: 50%; }
+.arrow:hover { background: rgb(22 77 64 / 0.09); }
+.indicators { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; }
+.indicator { width: 24px; height: 44px; }
+.indicator span { width: 7px; height: 7px; border-radius: 50%; background: #748d80; }
+.indicator[aria-current='true'] span { width: 18px; border-radius: 8px; background: #164d40; }
+@media (max-width: 700px) { .stage { height: clamp(220px, 70vw, 320px); } .card { left: 43%; } }

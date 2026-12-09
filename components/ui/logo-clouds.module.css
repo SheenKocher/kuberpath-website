@@ -1,0 +1,63 @@
+.cloud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px 32px;
+  margin: 32px auto 0;
+}
+
+.item {
+  display: flex;
+  width: 150px;
+  flex: 0 0 150px;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  text-align: center;
+}
+
+.logoFrame {
+  display: flex;
+  width: 100%;
+  height: 68px;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoFrame img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.placeholder {
+  border: 1px dashed var(--border);
+  border-radius: 4px;
+  color: var(--foreground);
+  background: var(--background);
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+.name {
+  color: var(--foreground);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 700px) {
+  .cloud {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  .item {
+    width: 100%;
+    min-width: 0;
+  }
+
+}

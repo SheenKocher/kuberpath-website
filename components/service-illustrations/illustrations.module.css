@@ -1,0 +1,7 @@
+.artwork { aspect-ratio:220 / 180; }
+.artwork svg { display:block; width:100%; height:auto; overflow:visible; }
+/* Complete line art is the default, including without JavaScript or motion. */
+.artwork path { stroke-dashoffset:0; }
+@media (prefers-reduced-motion:reduce) {
+  .artwork path { stroke-dasharray:none !important; stroke-dashoffset:0 !important; opacity:revert-layer; }
+}
