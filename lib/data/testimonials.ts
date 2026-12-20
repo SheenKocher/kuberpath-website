@@ -21,7 +21,7 @@ export const testimonials: Testimonial[] = [
     "theme": "Understanding Beyond Numbers",
     "quote": "What I appreciate about KuberPath Investments is their approach to understanding my family's financial aspirations before discussing investment options. They recognise that every individual has different priorities and responsibilities. The personalised attention and thoughtful conversations make the entire investment experience feel more meaningful.",
     "image": "/testimonials/portraits/rakesh-madan",
-    "imageFile": "rakesh-madan.webp",
+    "imageFile": "rakesh.png",
     "imageAlt": "Photograph supplied for Rakesh Madan",
     "objectPosition": "50% 35%",
     "approval": {
