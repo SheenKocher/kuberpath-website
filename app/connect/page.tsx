@@ -1,6 +1,6 @@
 import { CopyContactDetail } from '@/components/connect/copy-contact-detail'
 import type { Metadata } from 'next'
-import { ArrowUpRight, BookUser, Building2, Globe, Mail, MapPin, MessageCircle, Phone, ShieldCheck, Sprout } from 'lucide-react'
+import { ArrowUpRight, BookUser, Globe, Mail, MapPin, MessageCircle, Phone, Sprout } from 'lucide-react'
 import { businessContact as contact, contactLinks } from '@/lib/data/business-contact'
 import { SharingTools } from '@/components/connect/sharing-tools'
 import styles from '@/components/connect/connect-card.module.css'
@@ -20,11 +20,7 @@ const quickActions = [
   { label: 'Email', href: contactLinks.email, icon: Mail },
   { label: 'Website', href: contact.website, icon: Globe },
 ]
-const services = [
-  { label: 'Investment Solutions', href: '/#services-build', icon: Sprout },
-  { label: 'Insurance & Protection', href: '/#services-protect', icon: ShieldCheck },
-  { label: 'Estate & Business Solutions', href: '/#services-preserve', icon: Building2 },
-]
+
 
 export default function ConnectPage() {
   return <main className={styles.page}>
@@ -47,9 +43,9 @@ export default function ConnectPage() {
         <nav className={styles.quickActions} aria-label="Contact Apoorva">
           {quickActions.map(({ label, href, icon: Icon }) => <a key={label} href={href}><span><Icon size={22} strokeWidth={1.6} aria-hidden="true" /></span>{label}</a>)}
         </nav>
-        <section className={styles.services} aria-labelledby="connect-services"><h2 id="connect-services">How We Can Help</h2>
-          {services.map(({ label, href, icon: Icon }) => <a key={label} href={href}><Icon size={20} strokeWidth={1.5} aria-hidden="true" /><span>{label}</span><ArrowUpRight size={17} aria-hidden="true" /></a>)}
-        </section>
+        <nav className={styles.services} aria-label="Explore our services">
+          <a href="/#services"><Sprout size={20} strokeWidth={1.5} aria-hidden="true" /><span>Our Services</span><ArrowUpRight size={17} aria-hidden="true" /></a>
+        </nav>
         <address className={styles.contactInfo}>
           <div className={styles.contactRow}><a href={contactLinks.call}><Phone size={18} aria-hidden="true" /><span>{contact.displayPhone}</span></a><CopyContactDetail value={contact.displayPhone} label="phone number" /></div>
           <a href={contactLinks.email}><Mail size={18} aria-hidden="true" /><span>{contact.email}</span></a>
