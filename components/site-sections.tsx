@@ -1,3 +1,4 @@
+import { testimonialsPublished } from '@/lib/features'
 import { SiteHeader } from '@/components/site-header'
 import { WhyChooseUsSection } from '@/components/why-choose-us'
 import { ServicesSection } from '@/components/services-section'
@@ -45,7 +46,7 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 
 export function Header() {
   const headerNavigation = [...navigation]
-  if (process.env.NODE_ENV === 'development') {
+  if (testimonialsPublished) {
     headerNavigation.splice(5, 0, ['Client Experiences', '#testimonials'])
   }
   return <SiteHeader logo={<Logo />} navigation={headerNavigation} />

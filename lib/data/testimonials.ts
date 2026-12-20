@@ -12,8 +12,7 @@ export type Testimonial = {
 }
 
 // Source: references/assets/testimonials/testimonials.txt (never served publicly).
-// Supplied text is preserved verbatim, including “Ny experience” pending review.
-// Preview only: production rendering and portrait access are deliberately disabled.
+// Publication is controlled centrally by lib/features.ts.
 export const testimonials: Testimonial[] = [
   {
     "id": "rakesh-madan",

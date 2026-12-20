@@ -3,7 +3,7 @@ import { mkdir } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 
 const referenceRoot = fileURLToPath(new URL('../../references/assets/testimonials/', import.meta.url))
-// Keep unapproved portraits out of public/. Only the development-only route serves them.
+// Portraits stay outside public/ so the shared publication flag controls access.
 const outputRoot = fileURLToPath(new URL('../assets/testimonials/', import.meta.url))
 const images = [
   ['Rakesh_Madan.png', 'rakesh-madan.webp'],

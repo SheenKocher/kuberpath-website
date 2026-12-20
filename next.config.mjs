@@ -2,6 +2,9 @@
 const nextConfig = {
   typescript: { ignoreBuildErrors: true },
   images: { unoptimized: true },
+  outputFileTracingIncludes: {
+    '/testimonials/portraits/*': ['./assets/testimonials/**/*'],
+  },
   async headers() {
     return [{ source: '/:path*', headers: [
       { key: 'X-Content-Type-Options', value: 'nosniff' },
