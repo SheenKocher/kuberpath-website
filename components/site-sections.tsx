@@ -44,7 +44,11 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 }
 
 export function Header() {
-  return <SiteHeader logo={<Logo />} navigation={navigation} />
+  const headerNavigation = [...navigation]
+  if (process.env.NODE_ENV === 'development') {
+    headerNavigation.splice(5, 0, ['Client Experiences', '#testimonials'])
+  }
+  return <SiteHeader logo={<Logo />} navigation={headerNavigation} />
 }
 
 export function Hero() {

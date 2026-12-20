@@ -20,3 +20,16 @@
 @media (prefers-reduced-motion:reduce) {
   .header, .inner, .header .link { transition:none; }
 }
+
+/* The extra testimonial link uses the existing hamburger at narrower desktop
+   widths, keeping the logo, CTA and navigation from overlapping. */
+@media (min-width:1001px) and (max-width:1200px) {
+  .header[data-expanded-navigation='true'] .desktop { display:none; }
+  .header[data-expanded-navigation='true'] .inner { justify-content:space-between; }
+  .header[data-expanded-navigation='true'] .mobile { display:block; position:relative; }
+  .header[data-expanded-navigation='true'] .mobile summary { cursor:pointer; list-style:none; display:flex; flex-direction:column; justify-content:center; gap:5px; width:44px; height:44px; padding:10px; }
+  .header[data-expanded-navigation='true'] .mobile summary::-webkit-details-marker { display:none; }
+  .header[data-expanded-navigation='true'] .mobile summary span { width:24px; height:2px; background:var(--primary); }
+  .header[data-expanded-navigation='true'] .mobile nav { position:absolute; z-index:10; right:0; top:50px; width:250px; background:var(--background); border:1px solid var(--border); display:flex; flex-direction:column; padding:12px 20px; }
+  .header[data-expanded-navigation='true'] .mobile nav a { padding:10px 12px; font-size:14px; }
+}

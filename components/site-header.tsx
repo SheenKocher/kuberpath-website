@@ -90,7 +90,7 @@ export function SiteHeader({ logo, navigation }: { logo: ReactNode; navigation: 
 
   const links = navigation.map(([label, href]) => <a key={href} className={styles.link} href={href} aria-current={active === href ? 'location' : undefined} onClick={event => navigate(event, href)}>{label}</a>)
 
-  return <header ref={header} className={`site-header ${styles.header}`} data-scrolled={scrolled}>
+  return <header ref={header} className={`site-header ${styles.header}`} data-scrolled={scrolled} data-expanded-navigation={navigation.length > 7}>
     <div className={`header-inner ${styles.inner}`}>
       {logo}
       <nav className={`desktop-nav ${styles.desktop}`} aria-label="Main navigation">{links}</nav>
