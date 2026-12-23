@@ -5,7 +5,7 @@ import { Dialog } from '@base-ui/react/dialog'
 import { Expand, Minus, Plus, RotateCcw, X } from 'lucide-react'
 import styles from './hero-lightbox.module.css'
 
-const source = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Financial%20Life%20Cycle%20Journey-tzND3F8wESl9tcKSZUjqaNNsPsypUs.png'
+const source = '/Kube%E2%82%B9Path%20Financial%20Life%20Cycle.png'
 const description = 'Financial Life Cycle Planning: an illustrated path through education, work, raising a family, buying a home, and retirement.'
 type View = { scale: number; x: number; y: number }
 const initialView: View = { scale: 1, x: 0, y: 0 }
@@ -61,7 +61,7 @@ export function HeroLightbox() {
       if (!isOpen) { update(initialView); pointers.current.clear() }
     }}>
       <Dialog.Trigger className={styles.trigger} aria-label="Enlarge Financial Life Cycle Planning illustration">
-        <picture><source type="image/webp" srcSet="/financial-life-cycle-journey.webp" /><img src={source} width={1671} height={941} fetchPriority="high" alt={description} /></picture>
+        <picture><img src={source} width={1670} height={941} fetchPriority="high" alt={description} /></picture>
         <span className={styles.expand}><Expand size={19} aria-hidden="true" /></span>
       </Dialog.Trigger>
       <Dialog.Portal>
@@ -88,8 +88,8 @@ export function HeroLightbox() {
               pointers.current.set(event.pointerId, { x: event.clientX, y: event.clientY })
             }} onPointerMove={move} onPointerUp={(event) => pointers.current.delete(event.pointerId)} onPointerCancel={(event) => pointers.current.delete(event.pointerId)} onLostPointerCapture={(event) => pointers.current.delete(event.pointerId)}>
               <picture style={{ transform: `translate(${view.x}px, ${view.y}px) scale(${view.scale})` }}>
-                <source type="image/webp" srcSet="/financial-life-cycle-journey.webp" />
-                <img src={source} width={1671} height={941} alt={description} draggable={false} />
+                
+                <img src={source} width={1670} height={941} alt={description} draggable={false} />
               </picture>
             </div>
           </div>

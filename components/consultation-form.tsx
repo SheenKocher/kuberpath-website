@@ -15,7 +15,7 @@ export function ConsultationForm() {
       '',
       `How can we help?\n${data.get('message')}`,
     ].join('\n')
-    const href = `mailto:pathkuber@gmail.com?subject=${encodeURIComponent('Consultation enquiry')}&body=${encodeURIComponent(body)}`
+    const href = `mailto:letstalk@kuberpath.com?subject=${encodeURIComponent('Consultation enquiry')}&body=${encodeURIComponent(body)}`
     window.location.href = href
     setReady(true)
   }

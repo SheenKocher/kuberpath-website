@@ -13,7 +13,7 @@ export const consumerBenefits: ConsumerBenefit[] = [
 export const transparencyCommitments: TransparencyCommitment[] = [
   { id: 'suitability', icon: 'balance', title: 'Suitability Over Commissions', body: 'We evaluate financial products based on their suitability for your needs, rather than the commissions they generate.' },
   { id: 'independent-ownership', icon: 'ownership', title: 'Independent Ownership', body: 'We are neither owned nor funded by any product manufacturer.' },
-  { id: 'no-incentives', icon: 'gift', title: 'No Gifts or External Incentives', body: 'We do not accept gifts, sponsored trips or non-financial incentives from product manufacturers.' },
+  { id: 'no-incentives', icon: 'gift', title: 'No Gifts or External Incentives', body: 'We do not accept gifts, sponsored trips or non-financial incentives from AMCs etc.' },
   { id: 'no-preferential-arrangements', icon: 'agreement', title: 'No Preferential Commercial Arrangements', body: 'We do not accept marketing subsidies or enter into preferential co-branding arrangements.' },
 ]
 

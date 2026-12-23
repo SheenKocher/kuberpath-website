@@ -25,7 +25,7 @@ export const serviceCategories: ServiceCategory[] = [
     id: 'build', label: '01 — BUILD', title: 'Investment Solutions', illustration: 'growth',
     services: [
       { id: 'mutual-funds', slug: 'mutual-funds', name: 'Mutual Funds' },
-      { id: 'stocks', slug: 'stocks', name: 'Stocks' },
+      { id: 'SIF', slug: 'SIF', name: 'SIF' },
       { id: 'portfolio-management', slug: 'portfolio-management-services', name: 'Portfolio Management Services (PMS)' },
       { id: 'international-investments', slug: 'international-investments', name: 'International Investments' },
       { id: 'real-estate', slug: 'real-estate-investments', name: 'Real Estate Investments' },

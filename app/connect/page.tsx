@@ -1,6 +1,6 @@
 import { CopyContactDetail } from '@/components/connect/copy-contact-detail'
 import type { Metadata } from 'next'
-import { ArrowUpRight, BookUser, Globe, Mail, MapPin, MessageCircle, Phone, Sprout } from 'lucide-react'
+import { ArrowUpRight, BookUser, Globe, Mail, MessageCircle, Phone, Sprout } from 'lucide-react'
 import { businessContact as contact, contactLinks } from '@/lib/data/business-contact'
 import { SharingTools } from '@/components/connect/sharing-tools'
 import styles from '@/components/connect/connect-card.module.css'
@@ -50,7 +50,6 @@ export default function ConnectPage() {
           <div className={styles.contactRow}><a href={contactLinks.call}><Phone size={18} aria-hidden="true" /><span>{contact.displayPhone}</span></a><CopyContactDetail value={contact.displayPhone} label="phone number" /></div>
           <a href={contactLinks.email}><Mail size={18} aria-hidden="true" /><span>{contact.email}</span></a>
           <a href={contact.website}><Globe size={18} aria-hidden="true" /><span>{new URL(contact.website).hostname}</span></a>
-          <div className={styles.contactRow}><a href={contactLinks.maps} target="_blank" rel="noopener noreferrer"><MapPin size={18} aria-hidden="true" /><span>{contact.address.display}</span></a><CopyContactDetail value={contact.address.full} label="office address" /></div>
         </address>
         <SharingTools />
       </div>

@@ -21,11 +21,9 @@ const illustration = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width=
   <g font-family="Arial, sans-serif" fill="#E1EBE4"><text x="76" y="285" font-size="26">${escape(contact.designation)}</text></g>
   <g font-family="Arial, sans-serif" fill="#F8F6EF">
     <text x="76" y="365" font-size="30">${escape(contact.displayPhone)}</text>
-    <text x="76" y="410" font-size="24">${escape(contact.address.display)}</text>
-    <text x="76" y="442" font-size="22" fill="#E1EBE4">${escape(contact.address.region)}, ${escape(contact.address.country)}</text>
   </g>
-  <path d="M76 490h62" stroke="#BA9860" stroke-width="2"/>
-  <text x="76" y="536" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#D8BC8B">${escape(contact.tagline)}</text>
+  <path d="M76 430h62" stroke="#BA9860" stroke-width="2"/>
+  <text x="76" y="478" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#D8BC8B">${escape(contact.tagline)}</text>
 </svg>`)
 await sharp(illustration).composite([{ input: logo, left: 72, top: 62 }, { input: portrait, left: 770, top: 143 }]).jpeg({ quality: 88, mozjpeg: true }).toFile(`${publicRoot}${contact.previewImage}`)
 console.log('Generated optimized founder portrait and 1200 × 630 e-card preview from existing assets.')

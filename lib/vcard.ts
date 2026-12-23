@@ -16,7 +16,6 @@ function foldLine(line: string) {
 }
 
 export function createVCard(contact: BusinessContact): string {
-  const address = contact.address
   return [
     'BEGIN:VCARD', 'VERSION:3.0',
     `N:${escapeValue(contact.familyName)};${escapeValue(contact.givenName)};;;`,
@@ -26,7 +25,6 @@ export function createVCard(contact: BusinessContact): string {
     `TEL;TYPE=WORK,VOICE:${contact.phone}`,
     `EMAIL;TYPE=INTERNET,WORK:${escapeValue(contact.email)}`,
     `URL:${contact.website}`,
-    `ADR;TYPE=WORK:;;${[address.street, address.city, address.region, address.postalCode, address.country].map(escapeValue).join(';')}`,
     'END:VCARD',
   ].map(foldLine).join('\r\n') + '\r\n'
 }

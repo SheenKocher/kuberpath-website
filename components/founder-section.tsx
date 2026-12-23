@@ -32,13 +32,13 @@ export function FounderSection() {
             <p className="section-label"><span aria-hidden="true" />Meet the Founder</p>
             <h2>The Vision Behind <em>KuberPath</em></h2>
             <div className={styles.copy}>
-              <p>With an extensive professional journey spanning 25 years at American Express, Apoorva Kocher brings together corporate experience, financial knowledge, technological expertise and an entrepreneurial mindset.</p>
+              <p>Drawing on 25 years of experience with a global financial services organisation, Apoorva Kocher brings together corporate experience, financial knowledge, technological expertise and an entrepreneurial mindset.</p>
               <p>She established KuberPath Investments with a clear vision — to make investment knowledge accessible to everyone and empower individuals to take informed steps towards their financial aspirations.</p>
             </div>
             <ul className={styles.highlights} aria-label="Key qualifications">
-              <li>25 years of corporate experience at American Express</li>
+              <li>25 years of experience with a global financial services organisation</li>
               <li>MBA in Finance</li>
-              <li>NISM Certification</li>
+              <li>NISM Certified Distributer</li>
             </ul>
             <FounderProfile />
           </div>

@@ -9,7 +9,7 @@
 .close, .controls { pointer-events:auto; position:absolute; z-index:2; background:var(--primary); border:1px solid #ffffff60; border-radius:999px; box-shadow:0 2px 12px #0003; }
 .close { top:max(12px, env(safe-area-inset-top)); right:max(12px, env(safe-area-inset-right)); display:grid; place-items:center; width:44px; height:44px; cursor:pointer; }
 .stage { position:absolute; inset:calc(68px + env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) calc(76px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); display:flex; align-items:center; justify-content:center; overflow:hidden; pointer-events:auto; }
-.frame { width:100%; max-width:calc((100dvh - 144px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 1671 / 941); aspect-ratio:1671 / 941; touch-action:none; user-select:none; cursor:grab; }
+.frame { width:100%; max-width:calc((100dvh - 144px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 1670 / 941); aspect-ratio:1670 / 941; touch-action:none; user-select:none; cursor:grab; }
 .frame:active { cursor:grabbing; }
 .frame picture { display:block; width:100%; height:100%; transform-origin:center; }
 .frame img { display:block; width:100%; height:100%; object-fit:contain; pointer-events:none; }

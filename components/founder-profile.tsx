@@ -5,9 +5,9 @@ import { Sheet, SheetClose, SheetContent, SheetDescription, SheetTitle, SheetTri
 import styles from './founder-section.module.css'
 
 const qualifications = [
-  '25 years of corporate experience at American Express',
+  '25 years of experience with a global financial services organisation',
   'MBA in Finance',
-  'NISM Certification',
+  'NISM Certified Distributer',
   'Project Management Professional (PMP)',
   'Advanced Technology Management',
 ]
