@@ -1,0 +1,5 @@
+.link { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 10px 16px; border: 1px solid #BA9860; border-radius: 999px; background: #164D40; color: #fff; font-family: inherit; font-size: 13px; font-weight: 500; line-height: 1.5; text-decoration: none; transition: background-color 200ms ease; }
+.link svg { flex: none; }
+.link:hover { background: #1C5D4E; }
+.link:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+@media (prefers-reduced-motion:reduce) { .link { transition:none; } }

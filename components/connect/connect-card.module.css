@@ -19,7 +19,7 @@
 .secondaryButton { color:#164D40; background:transparent; border-color:#BA9860; }
 .secondaryButton:hover { background:#E1EBE4; }
 .secondaryButton:disabled { opacity:.6; cursor:wait; }
-.quickActions { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin:22px 0 26px; }
+.quickActions { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; margin:22px 0 26px; }
 .quickActions a { display:flex; flex-direction:column; align-items:center; gap:7px; color:#164D40; font-size:11px; font-weight:600; min-height:68px; }
 .quickActions a > span { display:grid; place-items:center; height:46px; width:46px; background:#E1EBE4; border:1px solid #CCDACE; border-radius:50%; transition:background-color 180ms ease; }
 .quickActions a:hover > span { background:#CCDACE; }
@@ -63,3 +63,7 @@
 .detailCopy button:hover { background:#E1EBE4; }
 .manualDetail { position:absolute; right:0; left:0; top:100%; z-index:2; padding:12px; border:1px solid #BA9860; border-radius:6px; background:#F8F6EF; font-size:12px; }
 .manualDetail input { display:block; width:100%; min-height:44px; padding:8px; margin-top:6px; border:1px solid #CCDACE; background:#fff; color:#252D29; font:inherit; }
+
+
+
+@media (max-width:380px) { .quickActions { gap:4px; } .quickActions a { font-size:10px; } .quickActions a > span { width:44px; height:44px; } }

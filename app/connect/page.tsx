@@ -1,3 +1,4 @@
+import { LinkedInIcon } from '@/components/founder-linkedin'
 import { CopyContactDetail } from '@/components/connect/copy-contact-detail'
 import type { Metadata } from 'next'
 import { ArrowUpRight, BookUser, Globe, Mail, MessageCircle, Phone, Sprout } from 'lucide-react'
@@ -42,6 +43,7 @@ export default function ConnectPage() {
         <a className={styles.primaryButton} href="/connect/contact" download={contact.vcardFilename}><BookUser size={20} aria-hidden="true" />Save My Contact</a>
         <nav className={styles.quickActions} aria-label="Contact Apoorva">
           {quickActions.map(({ label, href, icon: Icon }) => <a key={label} href={href}><span><Icon size={22} strokeWidth={1.6} aria-hidden="true" /></span>{label}</a>)}
+          <a href={contact.linkedin} target="_blank" rel="noopener noreferrer" aria-label="Apoorva Kocher on LinkedIn (opens in a new tab)"><span><LinkedInIcon /></span>LinkedIn</a>
         </nav>
         <nav className={styles.services} aria-label="Explore our services">
           <a href="/#services"><Sprout size={20} strokeWidth={1.5} aria-hidden="true" /><span>Our Services</span><ArrowUpRight size={17} aria-hidden="true" /></a>

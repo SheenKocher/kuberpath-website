@@ -1,6 +1,7 @@
 'use client'
 
 import { ArrowRight, X } from 'lucide-react'
+import { FounderLinkedIn } from '@/components/founder-linkedin'
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import styles from './founder-section.module.css'
 
@@ -21,8 +22,13 @@ export function FounderProfile() {
         <div className={styles.sheetScroll}>
           <header className={styles.sheetHeader}>
             <p className={styles.sheetEyebrow}>Meet the Founder</p>
-            <SheetTitle className={styles.sheetTitle}>Apoorva Kocher</SheetTitle>
-            <SheetDescription className={styles.sheetSubtitle}>Founder, KuberPath Investments</SheetDescription>
+            <div className={styles.sheetIdentityRow}>
+              <div className={styles.sheetIdentity}>
+                <SheetTitle className={styles.sheetTitle}>Apoorva Kocher</SheetTitle>
+                <SheetDescription className={styles.sheetSubtitle}>Founder, KuberPath Investments</SheetDescription>
+              </div>
+              <FounderLinkedIn />
+            </div>
           </header>
           <div className={styles.sheetContent}>
             <section>

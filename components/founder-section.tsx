@@ -1,3 +1,4 @@
+import { FounderLinkedIn } from '@/components/founder-linkedin'
 import Image from 'next/image'
 import { FounderProfile } from '@/components/founder-profile'
 import styles from './founder-section.module.css'
@@ -5,28 +6,22 @@ import styles from './founder-section.module.css'
 export function FounderSection() {
   return (
     <section id="founder" className={styles.founder}>
-      <div className="section">
+      <div className={`section ${styles.container}`}>
         <div className={styles.layout}>
           <div className={styles.portraitColumn}>
             <figure className={styles.portrait}>
               <div className={styles.portraitFrame}>
                 <div className={styles.portraitImage}>
-                  <Image src="/images/apoorva-kocher.png" alt="Apoorva Kocher, founder of KuberPath Investments" width={1243} height={1266} sizes="(max-width: 700px) 80vw, 36vw" />
+                  <Image src="/images/apoorva-kocher.png" alt="Apoorva Kocher, founder of KuberPath Investments" width={1243} height={1266} sizes="(max-width: 700px) 80vw, (max-width: 1440px) 30vw, 410px" />
                 </div>
               </div>
               <figcaption className={styles.caption}>
                 <h3>Apoorva Kocher</h3>
                 <p>Founder, KuberPath Investments</p>
+                <div className={styles.socialLink}><FounderLinkedIn /></div>
               </figcaption>
             </figure>
-            <div className={styles.message}>
-              <div className={styles.messageLabel}>Founder&apos;s Message</div>
-              <blockquote>
-                <p>“I believe financial knowledge and wealth creation should be accessible to everyone. At KuberPath Investments, trust comes before transactions, understanding comes before solutions, and your aspirations guide everything we do.</p>
-                <p>Prosperity is a journey that everyone deserves to embark upon.”</p>
-                <cite>— Apoorva Kocher</cite>
-              </blockquote>
-            </div>
+
           </div>
           <div className={styles.introduction}>
             <p className="section-label"><span aria-hidden="true" />Meet the Founder</p>
@@ -42,6 +37,14 @@ export function FounderSection() {
             </ul>
             <FounderProfile />
           </div>
+        </div>
+        <div className={styles.message}>
+          <div className={styles.messageLabel}>Founder&apos;s Message</div>
+          <blockquote>
+            <p>“I believe financial knowledge and wealth creation should be accessible to everyone. At KuberPath Investments, trust comes before transactions, understanding comes before solutions, and your aspirations guide everything we do.</p>
+            <p>Prosperity is a journey that everyone deserves to embark upon.”</p>
+            <cite>— Apoorva Kocher</cite>
+          </blockquote>
         </div>
       </div>
     </section>
